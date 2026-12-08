@@ -65,7 +65,7 @@ main {
   padding-inline: 1.25rem;
 }
 
-/* ---------- alpha warnings ---------- */
+/* ---------- release status ---------- */
 
 .wip-banner {
   background: var(--warn-bg);
@@ -74,6 +74,70 @@ main {
   font-size: 0.875rem;
   line-height: 1.5;
   padding-block: 0.5rem;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* The banner spans the page rather than the narrow reading column, so the
+   call to action stays on one line wherever there's room for it. */
+.wip-banner .wrap {
+  max-width: none;
+}
+
+.wip-banner a {
+  color: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.beta-invitation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-block: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+.beta-invitation-label {
+  margin: 0 0 0.25rem;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.beta-invitation h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.beta-invitation p:not(.beta-invitation-label) {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.beta-invitation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.contributor-options .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.contributor-link {
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .notice {
